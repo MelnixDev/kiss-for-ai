@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KISS for AI</title>
+<meta name="description" content="Keep AI work simple. One skill to avoid overengineering while preserving what matters.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#fff;min-height:100vh;min-height:100svh;display:grid;place-items:center;font-family:Inter,Arial,sans-serif}
+main{position:relative;text-align:center}
+h1{font-size:min(17vw,29vh,235px);font-weight:700;letter-spacing:-.07em;line-height:1;margin:0;padding-right:.07em;white-space:nowrap;cursor:default}
+em{display:inline-block;font:italic .71em/1 Georgia,serif;letter-spacing:-.065em;margin:0 .06em}
+nav{display:flex;justify-content:center;gap:12px;padding:clamp(22px,5vh,48px) 0;position:absolute;top:100%;width:100%;transition:opacity .24s,transform .24s}
+a{font-size:clamp(14px,1.3vw,17px);font-weight:600;white-space:nowrap;text-decoration:none;color:white;background:#242424;border-radius:32px;padding:14px 24px}
+a:last-child{background:white;color:black}
+a:hover{background:#ff653d;color:#080808}
+a:focus-visible{outline:3px solid #ff764e;outline-offset:5px}
+@media(hover:hover) and (pointer:fine) and (min-height:400px){
+main:not(:hover):not(:focus-within) nav{opacity:0;transform:translateY(7px);pointer-events:none}
+}
+@media(any-pointer:coarse){main:not(:hover):not(:focus-within) nav{opacity:1;transform:none;pointer-events:auto}}
+@media(prefers-reduced-motion:reduce){nav{transition:none}}
+@media(max-height:400px){nav{position:static;padding:14px 0}}
+</style>
+</head>
+<body>
+<main>
+<h1>KISS <em>for</em> AI</h1>
+<nav aria-label="Get KISS for AI">
+<a href="https://github.com/MelnixDev/kiss-for-ai">GitHub ↗</a>
+<a href="kiss-for-ai.zip" download>Get skill ↓</a>
+</nav>
+</main>
+</body>
+</html>
